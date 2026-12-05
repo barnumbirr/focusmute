@@ -40,7 +40,7 @@ jobs:
         run: cargo clippy --target x86_64-pc-windows-gnu --all-targets -- -D warnings
 
       - name: Audit advisories
-        uses: EmbarkStudios/cargo-deny-action@81891abc19297b21343b15ef67dc61e4aea74fda # v2.1.4
+        uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
         with:
           command: check advisories
 
