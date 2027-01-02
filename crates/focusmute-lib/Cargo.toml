@@ -28,7 +28,7 @@ libpulse-binding = "2"
 
 [target.'cfg(windows)'.dependencies]
 windows-core = "0.62"
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_Devices_DeviceAndDriverInstallation",
     "Win32_Devices_FunctionDiscovery",
     "Win32_Storage_FileSystem",
